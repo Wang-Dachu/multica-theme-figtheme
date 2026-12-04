@@ -1,0 +1,67 @@
+# Validates and publishes theme.zip on every version tag.
+# The Multica theme store reads the latest release's theme.zip; its manifest
+# version must match the tag.
+# To publish an existing tag again: gh workflow run release.yml --ref <tag>
+name: Release
+
+on:
+  push:
+    tags: ["v*", "[0-9]*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Resolve version tag
+        id: tag
+        run: |
+          version=$(jq -r .version manifest.json)
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            tag="${GITHUB_REF_NAME}"
+            stripped="${tag#v}"
+            if [ "$version" != "$stripped" ]; then
+              echo "::error::manifest.json version $version does not match tag $tag"
+              exit 1
+            fi
+          else
+            tag="v${version}"
+          fi
+          echo "name=$tag" >> "$GITHUB_OUTPUT"
+
+      - name: Build theme.zip
+        run: |
+          rm -f theme.zip
+          zip -r theme.zip manifest.json theme.css $(ls -d assets fonts images 2>/dev/null) -x '*.DS_Store' '*/.DS_Store' '__MACOSX/*'
+
+      - name: Validate theme.zip with multica theme-check
+        run: |
+          git clone --depth=1 --filter=blob:none --sparse https://github.com/multica-ai/multica.git /tmp/multica-check
+          git -C /tmp/multica-check sparse-checkout set scripts packages/core/appearance packages/ui/styles
+          node /tmp/multica-check/scripts/theme-check.mjs "$PWD/theme.zip"
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.tag.outputs.name }}
+        run: |
+          # A release published by hand keeps its theme.zip: the store pins
+          # the file it checked by its SHA-256.
+          if gh release view "$TAG" --json assets -q '.assets[].name' 2>/dev/null | grep -qx theme.zip; then
+            echo "$TAG already has theme.zip"
+            exit 0
+          fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" theme.zip --clobber
+          else
+            gh release create "$TAG" theme.zip --title "$TAG" --generate-notes
+          fi

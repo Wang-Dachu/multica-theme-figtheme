@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <!-- Seamless edge-wrapped organic sponge pores (gentle sunlit ochre) -->
+  <!-- Edge-wrapping left/right pore at y=22 -->
+  <ellipse cx="0" cy="22" rx="6.2" ry="5.4" fill="#c7ad56" fill-opacity="0.11"/>
+  <ellipse cx="-1" cy="21" rx="4" ry="3.4" fill="#a88c34" fill-opacity="0.06"/>
+  <ellipse cx="120" cy="22" rx="6.2" ry="5.4" fill="#c7ad56" fill-opacity="0.11"/>
+  <ellipse cx="119" cy="21" rx="4" ry="3.4" fill="#a88c34" fill-opacity="0.06"/>
+
+  <!-- Edge-wrapping top/bottom pore at x=68 -->
+  <ellipse cx="68" cy="0" rx="5" ry="4.6" fill="#c7ad56" fill-opacity="0.10"/>
+  <ellipse cx="68" cy="120" rx="5" ry="4.6" fill="#c7ad56" fill-opacity="0.10"/>
+
+  <!-- Primary organic pores with soft recessed depth & tiny sunlit edge -->
+  <ellipse cx="34" cy="24" rx="8.2" ry="7.4" transform="rotate(-14 34 24)" fill="#c7ad56" fill-opacity="0.12"/>
+  <ellipse cx="32.6" cy="22.8" rx="5.4" ry="4.7" transform="rotate(-14 32.6 22.8)" fill="#a88c34" fill-opacity="0.07"/>
+  <ellipse cx="36" cy="26.5" rx="3.2" ry="1.8" transform="rotate(-14 36 26.5)" fill="#fffef5" fill-opacity="0.14"/>
+
+  <ellipse cx="92" cy="36" rx="5.8" ry="5.2" transform="rotate(18 92 36)" fill="#c7ad56" fill-opacity="0.11"/>
+  <ellipse cx="91" cy="35" rx="3.6" ry="3.2" transform="rotate(18 91 35)" fill="#a88c34" fill-opacity="0.06"/>
+
+  <ellipse cx="58" cy="64" rx="9.4" ry="8.2" transform="rotate(10 58 64)" fill="#c7ad56" fill-opacity="0.11"/>
+  <ellipse cx="56.4" cy="62.6" rx="6.2" ry="5.2" transform="rotate(10 56.4 62.6)" fill="#a88c34" fill-opacity="0.065"/>
+  <ellipse cx="60.4" cy="66.6" rx="3.8" ry="2" transform="rotate(10 60.4 66.6)" fill="#fffef5" fill-opacity="0.14"/>
+
+  <ellipse cx="22" cy="86" rx="6.8" ry="6" transform="rotate(22 22 86)" fill="#c7ad56" fill-opacity="0.11"/>
+  <ellipse cx="20.8" cy="85" rx="4.2" ry="3.6" transform="rotate(22 20.8 85)" fill="#a88c34" fill-opacity="0.06"/>
+
+  <ellipse cx="96" cy="92" rx="7.6" ry="6.8" transform="rotate(-20 96 92)" fill="#c7ad56" fill-opacity="0.11"/>
+  <ellipse cx="94.6" cy="90.8" rx="4.8" ry="4.2" transform="rotate(-20 94.6 90.8)" fill="#a88c34" fill-opacity="0.06"/>
+  <ellipse cx="98.2" cy="94" rx="2.8" ry="1.6" transform="rotate(-20 98.2 94)" fill="#fffef5" fill-opacity="0.12"/>
+
+  <!-- Subtle micro-pores for natural texture balance -->
+  <circle cx="16" cy="54" r="3" fill="#c7ad56" fill-opacity="0.10"/>
+  <circle cx="76" cy="18" r="2.6" fill="#c7ad56" fill-opacity="0.09"/>
+  <circle cx="106" cy="62" r="3.4" fill="#c7ad56" fill-opacity="0.10"/>
+  <circle cx="48" cy="102" r="3.6" fill="#c7ad56" fill-opacity="0.10"/>
+  <circle cx="80" cy="76" r="2.4" fill="#c7ad56" fill-opacity="0.09"/>
+  <circle cx="40" cy="46" r="2.2" fill="#c7ad56" fill-opacity="0.08"/>
+</svg>

@@ -1,0 +1,112 @@
+{
+  "apiVersion": 1,
+  "id": "figtheme",
+  "name": "FigTheme",
+  "author": "Fig",
+  "version": "1.1.1",
+  "description": "SpongeBob & Bikini Bottom inspired theme for Multica — airy sunlit sand and lagoon blue in light mode, serene bioluminescent deep-sea night in dark mode.",
+  "options": [
+    {
+      "id": "bikini-bottom",
+      "type": "heading",
+      "label": {
+        "en": "Bikini Bottom Style",
+        "zh-Hans": "比奇堡风格"
+      },
+      "description": {
+        "en": "Customize character accent colors, underwater textures, cartoon outlines, and corner roundness.",
+        "zh-Hans": "自定义角色主题色、海绵气泡纹理、卡通描边与圆角弧度。"
+      }
+    },
+    {
+      "id": "character-accent",
+      "type": "select",
+      "label": {
+        "en": "Character Accent",
+        "zh-Hans": "角色主题色"
+      },
+      "description": {
+        "en": "Switch highlights, buttons, links, switches, and active indicators inspired by Bikini Bottom characters.",
+        "zh-Hans": "切换以比奇堡角色为灵感的强调色、按钮、链接、开关与激活态配色。"
+      },
+      "default": "spongebob",
+      "choices": [
+        {
+          "value": "spongebob",
+          "label": {
+            "en": "SpongeBob (Lagoon & Gold)",
+            "zh-Hans": "海绵宝宝（海洋蓝 / 经典黄）"
+          },
+          "swatch": "#0b6696"
+        },
+        {
+          "value": "patrick",
+          "label": {
+            "en": "Patrick Star (Coral Pink)",
+            "zh-Hans": "派大星（珊瑚粉）"
+          },
+          "swatch": "#b4295c"
+        },
+        {
+          "value": "squidward",
+          "label": {
+            "en": "Squidward (Seafoam Teal)",
+            "zh-Hans": "章鱼哥（海沫青）"
+          },
+          "swatch": "#0b6b66"
+        },
+        {
+          "value": "krabs",
+          "label": {
+            "en": "Mr. Krabs (Krusty Red)",
+            "zh-Hans": "蟹老板（蟹堡红）"
+          },
+          "swatch": "#b5262e"
+        }
+      ]
+    },
+    {
+      "id": "sponge-texture",
+      "type": "toggle",
+      "label": {
+        "en": "Sponge & Bubble Texture",
+        "zh-Hans": "海绵与气泡纹理"
+      },
+      "description": {
+        "en": "Show subtle sponge pores on the icon rail and rising ocean bubbles on the sidebar and bottom bar.",
+        "zh-Hans": "在左侧图标栏显示柔和海绵孔洞纹理，在侧边栏与底栏显示轻盈海底气泡。"
+      },
+      "default": true
+    },
+    {
+      "id": "cartoon-borders",
+      "type": "toggle",
+      "label": {
+        "en": "Cartoon Outlines",
+        "zh-Hans": "卡通描边风格"
+      },
+      "description": {
+        "en": "Add crisp comic outlines and playful offset shadows to pages, cards, and primary buttons.",
+        "zh-Hans": "为页面、卡片与主按钮添加利落的卡通描边与轻快偏移阴影。"
+      },
+      "default": true
+    },
+    {
+      "id": "corner-roundness",
+      "type": "slider",
+      "label": {
+        "en": "Corner Roundness",
+        "zh-Hans": "圆角弧度"
+      },
+      "description": {
+        "en": "Adjust the corner radius of buttons, inputs, cards, and panels.",
+        "zh-Hans": "调节按钮、输入框、卡片与页面容器的圆角弧度。"
+      },
+      "default": 0.625,
+      "min": 0.25,
+      "max": 1.25,
+      "step": 0.125,
+      "unit": "rem"
+    }
+  ]
+}
